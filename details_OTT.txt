@@ -1,0 +1,100 @@
+New measure--Sheet1
+
+1.IMdb = AVERAGE(Sheet1[IMDb Rating])
+2.Total Titles = COUNT(Sheet1[Type])
+
+New Table1:
+
+movie = FILTER(sheet1,Sheet1[Type]="Movie")
+create New measure-->movie table
+
+movies = COUNT(movie[Title])
+
+New table2:
+
+shows = FILTER(Sheet1,Sheet1[Type]="Tv show")
+
+new measure -->shows
+
+shows = COUNT(shows[Title])
+
+
+Dashboard:
+
+1.OTT PLATFORMS TREND ANALYSIS
+
+1. Popularity Score of movies and Popularity score of shows by Release Year(Line chart)
+x->Release yr(shows)
+y->popularity score(sheet1)
+
+2.Clustered Coloumn Chart(sheet1)Avg IMDb Rating by Platform
+
+x->platform
+y_>IMDb rating
+
+3.card
+1.Total titles(sheet1)
+2.movis(movie)
+3.shows(shos)
+
+4.new slicer
+1.Genre(sheet1)
+2.Age rating(shows)
+
+
+
+----------------------------
+movies:--
+
+
+
+
+1.Treemap(Movies by Genre)
+
+category-->Genre
+Values-->movies
+
+2.Line chart
+
+x-->Release yr
+Y-->Movies
+
+3.Stacked Column chart
+
+x-->platform
+
+y-->Average IMDb Rating
+
+4.Line chart
+x-->Release yr
+Y-->Popularity Score
+--------------------------------------
+
+TV Shows:
+1.Treemap:
+
+category-->Genre
+Values-->shows
+
+2.Line chart
+
+x-->Release yr
+y-->Shows
+
+3.Stacked Column chart
+
+x-->platform
+
+y-->IMDb rating
+
+4.Line chart
+
+x-->Release yr
+y-->popularityscore
+
+
+
+Go to Insert-->button-->select Blank
+
+Format-->Action,Turn onn Action
+Type-->Clear all slices
